@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Complaint - Hostel / College</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="links">
+            <a href="index.html">Home</a>
+            <a href="complaint-portal.html">Complaint Portal</a>
+            <a href="track-complaint.html">Track Complaint</a>
+        </nav>
+        <h1>Track Your Complaints</h1>
+        <p class="track-desc">Enter your email to see the status of all complaints you have submitted.</p>
+        <div class="form-card">
+            <form id="trackForm">
+                <div class="form-group">
+                    <label for="trackEmail">Email</label>
+                    <input type="email" id="trackEmail" name="email" placeholder="your@email.com" required>
+                </div>
+                <button type="submit" class="btn btn-primary" id="trackBtn">Track Complaints</button>
+            </form>
+            <div id="trackMessage" class="message"></div>
+        </div>
+        <div id="resultsSection" class="table-card" style="display: none; margin-top: 1.5rem;">
+            <h2 class="results-title">Your Complaints</h2>
+            <div id="resultsContent"></div>
+        </div>
+    </div>
+    <script src="js/track-complaint.js"></script>
+</body>
+</html>

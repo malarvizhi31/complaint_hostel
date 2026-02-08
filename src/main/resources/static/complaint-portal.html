@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Portal - Hostel / College</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <nav class="links">
+            <a href="index.html">Home</a>
+            <a href="complaint-portal.html">Complaint Portal</a>
+            <a href="track-complaint.html">Track Complaint</a>
+        </nav>
+        <h1>Submit a Complaint</h1>
+        <div class="form-card">
+            <form id="complaintForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Your full name" required>
+                </div>
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="complaint">Complaint</label>
+                    <textarea id="complaint" name="complaintText" placeholder="Describe your complaint..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" id="submitBtn">Submit Complaint</button>
+            </form>
+            <div id="message" class="message"></div>
+        </div>
+    </div>
+    <script src="js/complaint-portal.js"></script>
+</body>
+</html>

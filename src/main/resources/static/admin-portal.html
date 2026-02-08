@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Portal - Complaint Management</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Admin login (shown when not logged in) -->
+        <div id="adminLoginSection" class="admin-login-section">
+            <h1>Admin Login</h1>
+            <p class="admin-login-hint">This page is for administrators only.</p>
+            <div class="form-card" style="max-width: 400px; margin: 2rem auto;">
+                <form id="adminLoginForm">
+                    <div class="form-group">
+                        <label for="adminPassword">Password</label>
+                        <input type="password" id="adminPassword" placeholder="Admin password" required autocomplete="current-password">
+                    </div>
+                    <button type="submit" class="btn btn-primary" id="adminLoginBtn">Login</button>
+                    <div id="adminLoginError" class="message" style="margin-top: 1rem;"></div>
+                </form>
+            </div>
+            <p class="admin-back-link"><a href="index.html">Back to Home</a></p>
+        </div>
+
+        <!-- Admin dashboard (shown only after login) -->
+        <div id="adminDashboard" style="display: none;">
+            <nav class="links">
+                <a href="complaint-portal.html">Complaint Portal</a>
+            </nav>
+            <h1>Admin – View Complaints</h1>
+            <p class="admin-logout-wrap"><button type="button" id="adminLogoutBtn" class="btn btn-outline">Logout</button></p>
+            <div class="table-card">
+                <div id="loading" class="loading">Loading complaints...</div>
+                <div id="emptyState" class="empty-state" style="display: none;">No complaints yet.</div>
+                <table id="complaintsTable" style="display: none;">
+                    <thead>
+                        <tr>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Complaint</th>
+                            <th>Date</th>
+                            <th>Solved / Review</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tbody"></tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+    <script src="js/admin-portal.js"></script>
+</body>
+</html>
