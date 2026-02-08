@@ -5,10 +5,7 @@ target/
 .vscode/
 .idea/
 
-# Environment / secrets
+# Secrets
 .env
 application.properties
 application.yml
-
-# Logs
-*.log
